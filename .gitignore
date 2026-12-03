@@ -1,0 +1,7 @@
+# Fichiers generes automatiquement
+analyseur_lexical.c
+*.o
+*.exe
+
+# Configuration VS Code
+.vscode/
