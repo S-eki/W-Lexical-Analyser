@@ -54,25 +54,15 @@ L'analyseur lexical prend en charge :
 
 # 5. Architecture du projet
 
-W-Lexical-Analyzer/
-├── analyseur_lexical.flex
-├── symboles.h
-├── util.c
-├── test_yylex.c
-├── programme.w
-├── .gitignore
-└── README.md
-
-Description des fichiers
-
-Fichier| Description
-"analyseur_lexical.flex"| Contient les expressions régulières et les règles lexicales.
-"symboles.h"| Contient les constantes symboliques des unités lexicales.
-"util.c"| Associe les codes numériques aux noms des tokens.
-"test_yylex.c"| Programme principal permettant de tester l'analyseur.
-"programme.w"| Fichier source écrit dans le langage W.
-".gitignore"| Exclut les fichiers générés automatiquement du dépôt Git.
-"README.md"| Documentation et guide d'utilisation du projet.
+| Fichier | Description |
+| --- | --- |
+| `analyseur_lexical.flex` | Contient les expressions régulières et les règles de reconnaissance lexicale. |
+| `symboles.h` | Définit les constantes symboliques représentant les unités lexicales. |
+| `util.c` | Associe les codes numériques aux noms des tokens. |
+| `test_yylex.c` | Programme principal permettant de tester la fonction yylex(). |
+| `programme.w` | Contient le programme source écrit dans le langage W. |
+| `.gitignore` | Exclut les fichiers générés automatiquement lors de la compilation. |
+| `README.md` | Présente le projet et explique son installation et son utilisation. |
 
 # 6. Fonctionnement de l'analyseur lexical
 
