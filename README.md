@@ -1,9 +1,11 @@
 # Analyseur lexical du langage W
 
-"Language" (https://img.shields.io/badge/Langage-C-blue)
-"Flex" (https://img.shields.io/badge/Outil-Flex-orange)
-"Platform" (https://img.shields.io/badge/Plateforme-Windows-blue)
-"Status" (https://img.shields.io/badge/Statut-Fonctionnel-green)
+![Langage](https://img.shields.io/badge/Langage-C-blue)
+![Outil](https://img.shields.io/badge/Outil-Flex-orange)
+![Plateforme](https://img.shields.io/badge/Plateforme-Windows-blue)
+![Statut](https://img.shields.io/badge/Statut-Fonctionnel-green)
+
+
 
 # 1. Présentation du projet
 
@@ -41,13 +43,14 @@ L'analyseur lexical prend en charge :
 
 # 4. Technologies utilisées
 
-Technologie| Utilisation
-C| Langage de programmation
-Flex / WinFlexBison| Génération de l'analyseur lexical
-GCC| Compilation du code C
-MSYS2| Environnement de développement sous Windows
-VS Code| Éditeur de code
-GitHub| Hébergement et partage du projet
+| Technologie | Utilisation |
+| --- | --- |
+| C | Langage de programmation |
+| Flex | Génération de l'analyseur lexical |
+| GCC | Compilation du code C |
+| MSYS2 | Environnement de développement |
+| VS Code | Éditeur de code |
+| GitHub | Hébergement du projet |
 
 # 5. Architecture du projet
 
