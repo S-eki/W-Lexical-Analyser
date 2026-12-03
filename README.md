@@ -260,29 +260,31 @@ Vous pouvez également créer un nouveau fichier, par exemple "test.w", puis ex�
 
 .\test_yylex.exe test.w
 
-Tests proposés
+### Tests proposés
 
-Entrée| Résultat attendu
-"465"| NOMBRE
-"_variable"| ID_VAR
-"addition"| ID_FCT
-"tantque"| TANTQUE
-"25+10"| NOMBRE, PLUS, NOMBRE
-"si"| SI
-"Si"| ID_FCT
-"# commentaire"| Ignoré
-"@"| ERREUR
-Fichier vide| FIN
+| Entrée | Résultat attendu |
+| --- | --- |
+| `465` | NOMBRE |
+| `_variable` | ID_VAR |
+| `addition` | ID_FCT |
+| `tantque` | TANTQUE |
+| `25+10` | NOMBRE, PLUS, NOMBRE |
+| `si` | SI |
+| `Si` | ID_FCT |
+| `# commentaire` | Ignoré |
+| `@` | ERREUR |
+| Fichier vide | FIN |
 
-Quand faut-il recompiler ?
+### Quand faut-il recompiler ?
 
-Fichier modifié| Recompilation nécessaire
-"programme.w"| Non
-"analyseur_lexical.flex"| Oui, avec régénération Flex
-"symboles.h"| Oui
-"util.c"| Oui
-"test_yylex.c"| Oui
-"README.md"| Non
+| Fichier modifié | Recompilation nécessaire |
+| --- | --- |
+| `programme.w` | Non |
+| `analyseur_lexical.flex` | Oui, avec régénération Flex |
+| `symboles.h` | Oui |
+| `util.c` | Oui |
+| `test_yylex.c` | Oui |
+| `README.md` | Non |
 
 # 13. Gestion des erreurs lexicales
 
